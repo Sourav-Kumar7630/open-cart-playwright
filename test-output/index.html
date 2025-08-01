@@ -1,0 +1,2301 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 8 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="navigator-link">
+              <span class="suite-name border-failed">Open Cart Test Regression PW Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Open_Cart_Test_Regression_PW_Suite" class="navigator-link ">
+                    <span>C:\Users\SouravKumar\eclipse-workspace\open-cart-ui-automation-playwright\src\test\resources\testrunners\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Open_Cart_Test_Regression_PW_Suite" class="navigator-link ">
+                    <span class="test-stats">4 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Open_Cart_Test_Regression_PW_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Open_Cart_Test_Regression_PW_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Open_Cart_Test_Regression_PW_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Open_Cart_Test_Regression_PW_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Open_Cart_Test_Regression_PW_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">30 methods, 8 failed,  16 skipped,  6 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="hide-methods failed suite-Open_Cart_Test_Regression_PW_Suite"> (hide)</a> <!-- hide-methods failed suite-Open_Cart_Test_Regression_PW_Suite -->
+                      <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="show-methods failed suite-Open_Cart_Test_Regression_PW_Suite"> (show)</a> <!-- show-methods failed suite-Open_Cart_Test_Regression_PW_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Open_Cart_Test_Regression_PW_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_03_VerifyCheckoutCartTests" class="method navigator-link" hash-for-method="checkoutCartWithLoginTest">checkoutCartWithLoginTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_03_VerifyCheckoutCartTests" class="method navigator-link" hash-for-method="checkoutCartWithoutLoginTest">checkoutCartWithoutLoginTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(Sony VAIO, Tumblr)">shareProductToSocialPlatformTest(Sony VAIO, Tumblr)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(HP LP3065, NoPlatform)">shareProductToSocialPlatformTest(HP LP3065, NoPlatform)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(MacBook, Pinterest)">shareProductToSocialPlatformTest(MacBook, Pinterest)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(MacBook Air, Link)">shareProductToSocialPlatformTest(MacBook Air, Link)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(Product 8, Email)">shareProductToSocialPlatformTest(Product 8, Email)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="sortProductsByPriceTest">sortProductsByPriceTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Open_Cart_Test_Regression_PW_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title skipped">Skipped methods</span>
+                    <span class="show-or-hide-methods skipped">
+                      <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="hide-methods skipped suite-Open_Cart_Test_Regression_PW_Suite"> (hide)</a> <!-- hide-methods skipped suite-Open_Cart_Test_Regression_PW_Suite -->
+                      <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="show-methods skipped suite-Open_Cart_Test_Regression_PW_Suite"> (show)</a> <!-- show-methods skipped suite-Open_Cart_Test_Regression_PW_Suite -->
+                    </span>
+                    <div class="method-list-content skipped suite-Open_Cart_Test_Regression_PW_Suite">
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_03_VerifyCheckoutCartTests" class="method navigator-link" hash-for-method="addMoreProductToCartAndCheckoutTest">addMoreProductToCartAndCheckoutTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_01_VerifyOpenCartLoginTests" class="method navigator-link" hash-for-method="loginWithInvalidCredentialsTest">loginWithInvalidCredentialsTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_01_VerifyOpenCartLoginTests" class="method navigator-link" hash-for-method="loginWithValidCredentialsTest">loginWithValidCredentialsTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content skipped suite-Open_Cart_Test_Regression_PW_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title skipped">Retried methods</span>
+                    <span class="show-or-hide-methods skipped">
+                      <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="hide-methods skipped suite-Open_Cart_Test_Regression_PW_Suite"> (hide)</a> <!-- hide-methods skipped suite-Open_Cart_Test_Regression_PW_Suite -->
+                      <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="show-methods skipped suite-Open_Cart_Test_Regression_PW_Suite"> (show)</a> <!-- show-methods skipped suite-Open_Cart_Test_Regression_PW_Suite -->
+                    </span>
+                    <div class="method-list-content skipped suite-Open_Cart_Test_Regression_PW_Suite">
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(MacBook Air, Link)">shareProductToSocialPlatformTest(MacBook Air, Link)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(MacBook Air, Facebook)">shareProductToSocialPlatformTest(MacBook Air, Facebook)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(MacBook, Pinterest)">shareProductToSocialPlatformTest(MacBook, Pinterest)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(HP LP3065, NoPlatform)">shareProductToSocialPlatformTest(HP LP3065, NoPlatform)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(Product 8, Email)">shareProductToSocialPlatformTest(Product 8, Email)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(MacBook, Pinterest)">shareProductToSocialPlatformTest(MacBook, Pinterest)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(Canon EOS 5D, Twitter)">shareProductToSocialPlatformTest(Canon EOS 5D, Twitter)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(HP LP3065, NoPlatform)">shareProductToSocialPlatformTest(HP LP3065, NoPlatform)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(Sony VAIO, Tumblr)">shareProductToSocialPlatformTest(Sony VAIO, Tumblr)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(Product 8, Email)">shareProductToSocialPlatformTest(Product 8, Email)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(MacBook Air, Link)">shareProductToSocialPlatformTest(MacBook Air, Link)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(Sony VAIO, Tumblr)">shareProductToSocialPlatformTest(Sony VAIO, Tumblr)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(Apple Cinema 30&quot;, LinkedIn)">shareProductToSocialPlatformTest(Apple Cinema 30", LinkedIn)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content skipped suite-Open_Cart_Test_Regression_PW_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="hide-methods passed suite-Open_Cart_Test_Regression_PW_Suite"> (hide)</a> <!-- hide-methods passed suite-Open_Cart_Test_Regression_PW_Suite -->
+                      <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="show-methods passed suite-Open_Cart_Test_Regression_PW_Suite"> (show)</a> <!-- show-methods passed suite-Open_Cart_Test_Regression_PW_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Open_Cart_Test_Regression_PW_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_02_VerifyAddProductToCartTests" class="method navigator-link" hash-for-method="searchAndAddProductToCartWithLoginTest">searchAndAddProductToCartWithLoginTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_02_VerifyAddProductToCartTests" class="method navigator-link" hash-for-method="searchAndAddProductToCartWithoutLoginTest">searchAndAddProductToCartWithoutLoginTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_02_VerifyAddProductToCartTests" class="method navigator-link" hash-for-method="searchProductWhichNotExistsTest">searchProductWhichNotExistsTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(Apple Cinema 30&quot;, LinkedIn)">shareProductToSocialPlatformTest(Apple Cinema 30", LinkedIn)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(MacBook Air, Facebook)">shareProductToSocialPlatformTest(MacBook Air, Facebook)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="tests.TS_04_VerifyProductsPageTest" class="method navigator-link" hash-for-method="shareProductToSocialPlatformTest(Canon EOS 5D, Twitter)">shareProductToSocialPlatformTest(Canon EOS 5D, Twitter)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Open_Cart_Test_Regression_PW_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="panel Open_Cart_Test_Regression_PW_Suite">
+          <div class="suite-Open_Cart_Test_Regression_PW_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.TS_03_VerifyCheckoutCartTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="checkoutCartWithLoginTest">
+                  </a> <!-- checkoutCartWithLoginTest -->
+                  <span class="method-name">checkoutCartWithLoginTest</span>
+                  <div class="stack-trace">com.microsoft.playwright.TimeoutError: Error {
+  message=&apos;Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;//a[@href=&apos;#collapse-payment-address&apos;]&quot; to be visible
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;//a[@href=&apos;#collapse-payment-address&apos;]&quot; to be visible
+============================================================
+    at ProgressController.run (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\progress.js:96:26)
+    at Frame.waitForSelector (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:837:23)
+    at FrameDispatcher.waitForSelector (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\frameDispatcher.js:111:117)
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\dispatcher.js:401:46)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:990)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:980)
+	at com.microsoft.playwright.impl.PageImpl.lambda$waitForSelector$78(PageImpl.java:1420)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.waitForSelector(PageImpl.java:1419)
+	at com.microsoft.playwright.Page.waitForSelector(Page.java:6673)
+	at pages.ShoppingCartPage.checkoutCart(ShoppingCartPage.java:70)
+	at tests.TS_03_VerifyCheckoutCartTests.checkoutCartWithLoginTest(TS_03_VerifyCheckoutCartTests.java:69)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message=&apos;Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;//a[@href=&apos;#collapse-payment-address&apos;]&quot; to be visible
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+waiting for selector &quot;//a[@href=&apos;#collapse-payment-address&apos;]&quot; to be visible
+============================================================
+    at ProgressController.run (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\progress.js:96:26)
+    at Frame.waitForSelector (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:837:23)
+    at FrameDispatcher.waitForSelector (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\frameDispatcher.js:111:117)
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\dispatcher.js:401:46)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:188)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 33 more
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="checkoutCartWithoutLoginTest">
+                  </a> <!-- checkoutCartWithoutLoginTest -->
+                  <span class="method-name">checkoutCartWithoutLoginTest</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_03_VerifyCheckoutCartTests.checkoutCartWithoutLoginTest(TS_03_VerifyCheckoutCartTests.java:44)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Open_Cart_Test_Regression_PW_Suite-class-failed -->
+          <div class="suite-Open_Cart_Test_Regression_PW_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.TS_04_VerifyProductsPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(Sony VAIO, Tumblr)">
+                  </a> <!-- shareProductToSocialPlatformTest(Sony VAIO, Tumblr) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(Sony VAIO,Tumblr)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(HP LP3065, NoPlatform)">
+                  </a> <!-- shareProductToSocialPlatformTest(HP LP3065, NoPlatform) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(HP LP3065,NoPlatform)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at jdk.internal.reflect.GeneratedMethodAccessor81.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(MacBook, Pinterest)">
+                  </a> <!-- shareProductToSocialPlatformTest(MacBook, Pinterest) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(MacBook,Pinterest)</span>
+                  <div class="stack-trace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+    at CRExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\chromium\crExecutionContext.js:103:33)
+    at runNextTicks (node:internal/process/task_queues:61:5)
+    at processImmediate (node:internal/timers:437:9)
+    at async evaluateExpression (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\javascript.js:264:12)
+    at async InjectedScriptPollHandler.finishHandle (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dom.js:1030:22)
+    at async RerunnableTask.rerun (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:1883:73)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.clickImpl(FrameImpl.java:255)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$click$9(FrameImpl.java:246)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:246)
+	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:133)
+	at com.microsoft.playwright.Locator.click(Locator.java:1731)
+	at pages.ProductPage.viewProduct(ProductPage.java:113)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:59)
+	at jdk.internal.reflect.GeneratedMethodAccessor81.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+    at CRExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\chromium\crExecutionContext.js:103:33)
+    at runNextTicks (node:internal/process/task_queues:61:5)
+    at processImmediate (node:internal/timers:437:9)
+    at async evaluateExpression (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\javascript.js:264:12)
+    at async InjectedScriptPollHandler.finishHandle (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dom.js:1030:22)
+    at async RerunnableTask.rerun (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:1883:73)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 34 more
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(MacBook Air, Link)">
+                  </a> <!-- shareProductToSocialPlatformTest(MacBook Air, Link) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(MacBook Air,Link)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(Product 8, Email)">
+                  </a> <!-- shareProductToSocialPlatformTest(Product 8, Email) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(Product 8,Email)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="sortProductsByPriceTest">
+                  </a> <!-- sortProductsByPriceTest -->
+                  <span class="method-name">sortProductsByPriceTest</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.sortProductsByPriceTest(TS_04_VerifyProductsPageTest.java:36)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Open_Cart_Test_Regression_PW_Suite-class-failed -->
+          <div class="suite-Open_Cart_Test_Regression_PW_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">tests.TS_03_VerifyCheckoutCartTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addMoreProductToCartAndCheckoutTest">
+                  </a> <!-- addMoreProductToCartAndCheckoutTest -->
+                  <span class="method-name">addMoreProductToCartAndCheckoutTest</span>
+                  <div class="stack-trace">java.lang.Throwable: Method tests.TS_03_VerifyCheckoutCartTests.addMoreProductToCartAndCheckoutTest() on instance tests.TS_03_VerifyCheckoutCartTests@72e5a8e depends on not successfully finished methods 
+[tests.TS_03_VerifyCheckoutCartTests.checkoutCartWithLoginTest() on instance tests.TS_03_VerifyCheckoutCartTests@72e5a8e]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:150)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Open_Cart_Test_Regression_PW_Suite-class-skipped -->
+          <div class="suite-Open_Cart_Test_Regression_PW_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">tests.TS_01_VerifyOpenCartLoginTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithInvalidCredentialsTest">
+                  </a> <!-- loginWithInvalidCredentialsTest -->
+                  <span class="method-name">loginWithInvalidCredentialsTest</span>
+                  <div class="stack-trace">com.microsoft.playwright.TimeoutError: Error {
+  message=&apos;Timeout 30000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://naveenautomationlabs.com/opencart/&quot;, waiting until &quot;load&quot;
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://naveenautomationlabs.com/opencart/&quot;, waiting until &quot;load&quot;
+============================================================
+    at ProgressController.run (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\progress.js:96:26)
+    at Frame.goto (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:702:23)
+    at FrameDispatcher.goto (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\frameDispatcher.js:87:77)
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\dispatcher.js:401:46)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:401)
+	at com.microsoft.playwright.impl.PageImpl.lambda$navigate$32(PageImpl.java:800)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:800)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:41)
+	at com.microsoft.playwright.Page.navigate(Page.java:4303)
+	at tests.TestBase.startPlaywrightServer(TestBase.java:85)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:361)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:296)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:816)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:590)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message=&apos;Timeout 30000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://naveenautomationlabs.com/opencart/&quot;, waiting until &quot;load&quot;
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://naveenautomationlabs.com/opencart/&quot;, waiting until &quot;load&quot;
+============================================================
+    at ProgressController.run (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\progress.js:96:26)
+    at Frame.goto (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:702:23)
+    at FrameDispatcher.goto (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\frameDispatcher.js:87:77)
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\dispatcher.js:401:46)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:188)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 36 more
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithValidCredentialsTest">
+                  </a> <!-- loginWithValidCredentialsTest -->
+                  <span class="method-name">loginWithValidCredentialsTest</span>
+                  <div class="stack-trace">com.microsoft.playwright.TimeoutError: Error {
+  message=&apos;Timeout 30000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://naveenautomationlabs.com/opencart/&quot;, waiting until &quot;load&quot;
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://naveenautomationlabs.com/opencart/&quot;, waiting until &quot;load&quot;
+============================================================
+    at ProgressController.run (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\progress.js:96:26)
+    at Frame.goto (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:702:23)
+    at FrameDispatcher.goto (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\frameDispatcher.js:87:77)
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\dispatcher.js:401:46)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:401)
+	at com.microsoft.playwright.impl.PageImpl.lambda$navigate$32(PageImpl.java:800)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:800)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:41)
+	at com.microsoft.playwright.Page.navigate(Page.java:4303)
+	at tests.TestBase.startPlaywrightServer(TestBase.java:85)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:361)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:296)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:816)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:590)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message=&apos;Timeout 30000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://naveenautomationlabs.com/opencart/&quot;, waiting until &quot;load&quot;
+============================================================
+  name=&apos;TimeoutError
+  stack=&apos;TimeoutError: Timeout 30000ms exceeded.
+=========================== logs ===========================
+navigating to &quot;https://naveenautomationlabs.com/opencart/&quot;, waiting until &quot;load&quot;
+============================================================
+    at ProgressController.run (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\progress.js:96:26)
+    at Frame.goto (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:702:23)
+    at FrameDispatcher.goto (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\frameDispatcher.js:87:77)
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dispatchers\dispatcher.js:401:46)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:188)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 36 more
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Open_Cart_Test_Regression_PW_Suite-class-skipped -->
+          <div class="suite-Open_Cart_Test_Regression_PW_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">tests.TS_04_VerifyProductsPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(MacBook Air, Link)">
+                  </a> <!-- shareProductToSocialPlatformTest(MacBook Air, Link) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(MacBook Air,Link)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(MacBook Air, Facebook)">
+                  </a> <!-- shareProductToSocialPlatformTest(MacBook Air, Facebook) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(MacBook Air,Facebook)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(MacBook, Pinterest)">
+                  </a> <!-- shareProductToSocialPlatformTest(MacBook, Pinterest) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(MacBook,Pinterest)</span>
+                  <div class="stack-trace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+    at CRExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\chromium\crExecutionContext.js:103:33)
+    at async evaluateExpression (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\javascript.js:264:12)
+    at async InjectedScriptPollHandler.finishHandle (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dom.js:1030:22)
+    at async RerunnableTask.rerun (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:1883:73)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.clickImpl(FrameImpl.java:255)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$click$9(FrameImpl.java:246)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:246)
+	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:133)
+	at com.microsoft.playwright.Locator.click(Locator.java:1731)
+	at pages.ProductPage.viewProduct(ProductPage.java:113)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:59)
+	at jdk.internal.reflect.GeneratedMethodAccessor81.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+    at CRExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\chromium\crExecutionContext.js:103:33)
+    at async evaluateExpression (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\javascript.js:264:12)
+    at async InjectedScriptPollHandler.finishHandle (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dom.js:1030:22)
+    at async RerunnableTask.rerun (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:1883:73)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 34 more
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(HP LP3065, NoPlatform)">
+                  </a> <!-- shareProductToSocialPlatformTest(HP LP3065, NoPlatform) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(HP LP3065,NoPlatform)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(Product 8, Email)">
+                  </a> <!-- shareProductToSocialPlatformTest(Product 8, Email) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(Product 8,Email)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(MacBook, Pinterest)">
+                  </a> <!-- shareProductToSocialPlatformTest(MacBook, Pinterest) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(MacBook,Pinterest)</span>
+                  <div class="stack-trace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+    at CRExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\chromium\crExecutionContext.js:103:33)
+    at async evaluateExpression (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\javascript.js:264:12)
+    at async InjectedScriptPollHandler.finishHandle (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dom.js:1030:22)
+    at async RerunnableTask.rerun (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:1883:73)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.clickImpl(FrameImpl.java:255)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$click$9(FrameImpl.java:246)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.click(FrameImpl.java:246)
+	at com.microsoft.playwright.impl.LocatorImpl.click(LocatorImpl.java:133)
+	at com.microsoft.playwright.Locator.click(Locator.java:1731)
+	at pages.ProductPage.viewProduct(ProductPage.java:113)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:59)
+	at jdk.internal.reflect.GeneratedMethodAccessor81.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+=========================== logs ===========================
+waiting for selector &quot;text=&apos;MacBook&apos;&quot;
+  strict mode violation: &quot;text=&apos;MacBook&apos;&quot; resolved to 2 elements:
+    1) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;#cart &gt;&gt; text=MacBook&quot;)
+    2) &lt;a href=&quot;https://naveenautomationlabs.com/opencart/…&gt;MacBook&lt;/a&gt; aka playwright.$(&quot;text=MacBook Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at s &gt;&gt; a&quot;)
+
+============================================================
+    at CRExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\chromium\crExecutionContext.js:103:33)
+    at async evaluateExpression (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\javascript.js:264:12)
+    at async InjectedScriptPollHandler.finishHandle (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\dom.js:1030:22)
+    at async RerunnableTask.rerun (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-14666070968639739578\package\lib\server\frames.js:1883:73)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 34 more
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(Canon EOS 5D, Twitter)">
+                  </a> <!-- shareProductToSocialPlatformTest(Canon EOS 5D, Twitter) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(Canon EOS 5D,Twitter)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(HP LP3065, NoPlatform)">
+                  </a> <!-- shareProductToSocialPlatformTest(HP LP3065, NoPlatform) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(HP LP3065,NoPlatform)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at jdk.internal.reflect.GeneratedMethodAccessor81.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(Sony VAIO, Tumblr)">
+                  </a> <!-- shareProductToSocialPlatformTest(Sony VAIO, Tumblr) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(Sony VAIO,Tumblr)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(Product 8, Email)">
+                  </a> <!-- shareProductToSocialPlatformTest(Product 8, Email) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(Product 8,Email)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(MacBook Air, Link)">
+                  </a> <!-- shareProductToSocialPlatformTest(MacBook Air, Link) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(MacBook Air,Link)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(Sony VAIO, Tumblr)">
+                  </a> <!-- shareProductToSocialPlatformTest(Sony VAIO, Tumblr) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(Sony VAIO,Tumblr)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(Apple Cinema 30&quot;, LinkedIn)">
+                  </a> <!-- shareProductToSocialPlatformTest(Apple Cinema 30", LinkedIn) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(Apple Cinema 30",LinkedIn)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertTrue(Assert.java:56)
+	at org.testng.Assert.assertTrue(Assert.java:66)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Open_Cart_Test_Regression_PW_Suite-class-skipped -->
+          <div class="suite-Open_Cart_Test_Regression_PW_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.TS_02_VerifyAddProductToCartTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="searchAndAddProductToCartWithLoginTest">
+                  </a> <!-- searchAndAddProductToCartWithLoginTest -->
+                  <span class="method-name">searchAndAddProductToCartWithLoginTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="searchAndAddProductToCartWithoutLoginTest">
+                  </a> <!-- searchAndAddProductToCartWithoutLoginTest -->
+                  <span class="method-name">searchAndAddProductToCartWithoutLoginTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="searchProductWhichNotExistsTest">
+                  </a> <!-- searchProductWhichNotExistsTest -->
+                  <span class="method-name">searchProductWhichNotExistsTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Open_Cart_Test_Regression_PW_Suite-class-passed -->
+          <div class="suite-Open_Cart_Test_Regression_PW_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.TS_04_VerifyProductsPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(Apple Cinema 30&quot;, LinkedIn)">
+                  </a> <!-- shareProductToSocialPlatformTest(Apple Cinema 30", LinkedIn) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(Apple Cinema 30",LinkedIn)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(MacBook Air, Facebook)">
+                  </a> <!-- shareProductToSocialPlatformTest(MacBook Air, Facebook) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(MacBook Air,Facebook)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="shareProductToSocialPlatformTest(Canon EOS 5D, Twitter)">
+                  </a> <!-- shareProductToSocialPlatformTest(Canon EOS 5D, Twitter) -->
+                  <span class="method-name">shareProductToSocialPlatformTest</span>
+                  <span class="parameters">(Canon EOS 5D,Twitter)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Open_Cart_Test_Regression_PW_Suite-class-passed -->
+        </div> <!-- panel Open_Cart_Test_Regression_PW_Suite -->
+        <div panel-name="test-xml-Open_Cart_Test_Regression_PW_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\SouravKumar\eclipse-workspace\open-cart-ui-automation-playwright\src\test\resources\testrunners\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite thread-count=&quot;3&quot; parallel=&quot;tests&quot; name=&quot;Open Cart Test Regression PW Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;4&quot;&gt;
+  &lt;test thread-count=&quot;3&quot; parallel=&quot;tests&quot; name=&quot;Open Cart - Login Validation Test&quot; verbose=&quot;4&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.TS_01_VerifyOpenCartLoginTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Open Cart - Login Validation Test --&gt;
+  &lt;test thread-count=&quot;3&quot; parallel=&quot;tests&quot; name=&quot;Open Cart - Add Product to Cart Validation Test&quot; verbose=&quot;4&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.TS_02_VerifyAddProductToCartTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Open Cart - Add Product to Cart Validation Test --&gt;
+  &lt;test thread-count=&quot;3&quot; parallel=&quot;tests&quot; name=&quot;Open Cart - Checkout Cart Validation Test&quot; verbose=&quot;4&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.TS_03_VerifyCheckoutCartTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Open Cart - Checkout Cart Validation Test --&gt;
+  &lt;test thread-count=&quot;3&quot; parallel=&quot;tests&quot; name=&quot;Open Cart - Product Page Validation Test&quot; verbose=&quot;4&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.TS_04_VerifyProductsPageTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Open Cart - Product Page Validation Test --&gt;
+&lt;/suite&gt; &lt;!-- Open Cart Test Regression PW Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Open_Cart_Test_Regression_PW_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Open Cart Test Regression PW Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Open Cart - Login Validation Test (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Open Cart - Add Product to Cart Validation Test (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Open Cart - Checkout Cart Validation Test (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Open Cart - Product Page Validation Test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Open_Cart_Test_Regression_PW_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Open Cart Test Regression PW Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Open_Cart_Test_Regression_PW_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Open Cart Test Regression PW Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Open_Cart_Test_Regression_PW_Suite');
+function tableData_Open_Cart_Test_Regression_PW_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(30);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'shareProductToSocialPlatformTest')
+data.setCell(0, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(0, 3, 41629);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'checkoutCartWithLoginTest')
+data.setCell(1, 2, 'tests.TS_03_VerifyCheckoutCartTests')
+data.setCell(1, 3, 36782);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'shareProductToSocialPlatformTest')
+data.setCell(2, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(2, 3, 34265);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'shareProductToSocialPlatformTest')
+data.setCell(3, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(3, 3, 33428);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'shareProductToSocialPlatformTest')
+data.setCell(4, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(4, 3, 32526);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'shareProductToSocialPlatformTest')
+data.setCell(5, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(5, 3, 10609);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'shareProductToSocialPlatformTest')
+data.setCell(6, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(6, 3, 9133);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'shareProductToSocialPlatformTest')
+data.setCell(7, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(7, 3, 8069);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'shareProductToSocialPlatformTest')
+data.setCell(8, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(8, 3, 7358);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'shareProductToSocialPlatformTest')
+data.setCell(9, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(9, 3, 6747);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'searchAndAddProductToCartWithLoginTest')
+data.setCell(10, 2, 'tests.TS_02_VerifyAddProductToCartTests')
+data.setCell(10, 3, 6552);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'shareProductToSocialPlatformTest')
+data.setCell(11, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(11, 3, 6340);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'shareProductToSocialPlatformTest')
+data.setCell(12, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(12, 3, 5549);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'shareProductToSocialPlatformTest')
+data.setCell(13, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(13, 3, 5320);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'shareProductToSocialPlatformTest')
+data.setCell(14, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(14, 3, 5043);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'shareProductToSocialPlatformTest')
+data.setCell(15, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(15, 3, 4093);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'shareProductToSocialPlatformTest')
+data.setCell(16, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(16, 3, 3960);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'shareProductToSocialPlatformTest')
+data.setCell(17, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(17, 3, 3525);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'checkoutCartWithoutLoginTest')
+data.setCell(18, 2, 'tests.TS_03_VerifyCheckoutCartTests')
+data.setCell(18, 3, 3244);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'shareProductToSocialPlatformTest')
+data.setCell(19, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(19, 3, 3162);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'shareProductToSocialPlatformTest')
+data.setCell(20, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(20, 3, 3089);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'searchAndAddProductToCartWithoutLoginTest')
+data.setCell(21, 2, 'tests.TS_02_VerifyAddProductToCartTests')
+data.setCell(21, 3, 2866);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'sortProductsByPriceTest')
+data.setCell(22, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(22, 3, 1620);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'shareProductToSocialPlatformTest')
+data.setCell(23, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(23, 3, 778);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'searchProductWhichNotExistsTest')
+data.setCell(24, 2, 'tests.TS_02_VerifyAddProductToCartTests')
+data.setCell(24, 3, 745);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'shareProductToSocialPlatformTest')
+data.setCell(25, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(25, 3, 713);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'shareProductToSocialPlatformTest')
+data.setCell(26, 2, 'tests.TS_04_VerifyProductsPageTest')
+data.setCell(26, 3, 701);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'loginWithValidCredentialsTest')
+data.setCell(27, 2, 'tests.TS_01_VerifyOpenCartLoginTests')
+data.setCell(27, 3, 0);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'loginWithInvalidCredentialsTest')
+data.setCell(28, 2, 'tests.TS_01_VerifyOpenCartLoginTests')
+data.setCell(28, 3, 0);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'addMoreProductToCartAndCheckoutTest')
+data.setCell(29, 2, 'tests.TS_03_VerifyCheckoutCartTests')
+data.setCell(29, 3, 0);
+window.suiteTableData['Open_Cart_Test_Regression_PW_Suite']= { tableData: data, tableDiv: 'times-div-Open_Cart_Test_Regression_PW_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 8 minutes</span>
+              <div id="times-div-Open_Cart_Test_Regression_PW_Suite">
+              </div> <!-- times-div-Open_Cart_Test_Regression_PW_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Open_Cart_Test_Regression_PW_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Open Cart Test Regression PW Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Open_Cart_Test_Regression_PW_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Open_Cart_Test_Regression_PW_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_04_VerifyProductsPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">setupBeforeTestSuite</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_01_VerifyOpenCartLoginTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setupBeforeClass</span>
+                <span class="method-start">651 ms</span>
+              </div> <!-- configuration-class before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_02_VerifyAddProductToCartTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setupBeforeClass</span>
+                <span class="method-start">651 ms</span>
+              </div> <!-- configuration-class before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_03_VerifyCheckoutCartTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setupBeforeClass</span>
+                <span class="method-start">651 ms</span>
+              </div> <!-- configuration-class before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_01_VerifyOpenCartLoginTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">663 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_02_VerifyAddProductToCartTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">663 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_03_VerifyCheckoutCartTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">663 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">checkoutCartWithoutLoginTest</span>
+                <span class="method-start">13218 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=checkoutCartWithoutLoginTest status=FAILURE method=TS_03_VerifyCheckoutCartTests.ch...)</span>
+                <span class="method-start">16464 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">16828 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_02_VerifyAddProductToCartTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">searchAndAddProductToCartWithLoginTest</span>
+                <span class="method-start">26745 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=searchAndAddProductToCartWithLoginTest status=SUCCESS method=TS_02_VerifyAddProduct...)</span>
+                <span class="method-start">33298 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">33406 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_01_VerifyOpenCartLoginTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">loginWithInvalidCredentialsTest</span>
+                <span class="method-start">36156 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage</span>
+                <span class="method-start">36158 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">36159 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">loginWithValidCredentialsTest</span>
+                <span class="method-start">36160 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage</span>
+                <span class="method-start">36162 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_04_VerifyProductsPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setupBeforeClass</span>
+                <span class="method-start">36199 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">36201 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_03_VerifyCheckoutCartTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">checkoutCartWithLoginTest</span>
+                <span class="method-start">36810 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_02_VerifyAddProductToCartTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">searchAndAddProductToCartWithoutLoginTest</span>
+                <span class="method-start">44397 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=searchAndAddProductToCartWithoutLoginTest status=SUCCESS method=TS_02_VerifyAddProd...)</span>
+                <span class="method-start">47264 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">47357 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_04_VerifyProductsPageTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(MacBook Air, Facebook)</span>
+                <span class="method-start">47480 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_02_VerifyAddProductToCartTests</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">searchProductWhichNotExistsTest</span>
+                <span class="method-start">54644 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=searchProductWhichNotExistsTest status=SUCCESS method=TS_02_VerifyAddProductToCartT...)</span>
+                <span class="method-start">55390 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_03_VerifyCheckoutCartTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=checkoutCartWithLoginTest status=FAILURE method=TS_03_VerifyCheckoutCartTests.check...)</span>
+                <span class="method-start">73593 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">addMoreProductToCartAndCheckoutTest</span>
+                <span class="method-start">73819 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.TS_04_VerifyProductsPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">89110 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">89299 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(MacBook Air, Facebook)</span>
+                <span class="method-start">93540 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SUCCESS method=TS_04_VerifyProductsPageTest...)</span>
+                <span class="method-start">99090 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">99175 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(Canon EOS 5D, Twitter)</span>
+                <span class="method-start">107321 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">114069 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">114339 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(Canon EOS 5D, Twitter)</span>
+                <span class="method-start">122726 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SUCCESS method=TS_04_VerifyProductsPageTest...)</span>
+                <span class="method-start">131860 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">131966 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(MacBook Air, Link)</span>
+                <span class="method-start">144659 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">147822 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">148102 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(MacBook Air, Link)</span>
+                <span class="method-start">160253 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">192780 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">193020 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shareProductToSocialPlatformTest(MacBook Air, Link)</span>
+                <span class="method-start">201720 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=FAILURE method=TS_04_VerifyProductsPageTest...)</span>
+                <span class="method-start">204809 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">205015 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(Apple Cinema 30", LinkedIn)</span>
+                <span class="method-start">215083 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">219044 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">219456 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(Apple Cinema 30", LinkedIn)</span>
+                <span class="method-start">234444 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SUCCESS method=TS_04_VerifyProductsPageTest...)</span>
+                <span class="method-start">245054 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">245121 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(Product 8, Email)</span>
+                <span class="method-start">261047 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">268405 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">268645 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(Product 8, Email)</span>
+                <span class="method-start">284224 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">292294 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">292546 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shareProductToSocialPlatformTest(Product 8, Email)</span>
+                <span class="method-start">305320 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=FAILURE method=TS_04_VerifyProductsPageTest...)</span>
+                <span class="method-start">310641 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">310915 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(Sony VAIO, Tumblr)</span>
+                <span class="method-start">319710 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">323237 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">323480 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(Sony VAIO, Tumblr)</span>
+                <span class="method-start">338102 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">371531 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">371750 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shareProductToSocialPlatformTest(Sony VAIO, Tumblr)</span>
+                <span class="method-start">381483 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=FAILURE method=TS_04_VerifyProductsPageTest...)</span>
+                <span class="method-start">385577 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">385822 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(HP LP3065, NoPlatform)</span>
+                <span class="method-start">400605 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">406946 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">407184 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(HP LP3065, NoPlatform)</span>
+                <span class="method-start">420743 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">455008 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">455269 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shareProductToSocialPlatformTest(HP LP3065, NoPlatform)</span>
+                <span class="method-start">469927 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=FAILURE method=TS_04_VerifyProductsPageTest...)</span>
+                <span class="method-start">474971 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">475218 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(MacBook, Pinterest)</span>
+                <span class="method-start">484204 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">484985 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">485231 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">shareProductToSocialPlatformTest(MacBook, Pinterest)</span>
+                <span class="method-start">495547 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.sh...)</span>
+                <span class="method-start">496250 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">496547 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">shareProductToSocialPlatformTest(MacBook, Pinterest)</span>
+                <span class="method-start">509111 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=shareProductToSocialPlatformTest status=FAILURE method=TS_04_VerifyProductsPageTest...)</span>
+                <span class="method-start">509825 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">startPlaywrightServer</span>
+                <span class="method-start">510118 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">sortProductsByPriceTest</span>
+                <span class="method-start">522853 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closePage([TestResult name=sortProductsByPriceTest status=FAILURE method=TS_04_VerifyProductsPageTest.sortProd...)</span>
+                <span class="method-start">524474 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-suite after">
+                <span class="method-name">teardownAfterTestSuite</span>
+                <span class="method-start">524671 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

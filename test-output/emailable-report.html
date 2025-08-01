@@ -1,0 +1,1805 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Open Cart Test Regression PW Suite</th></tr>
+<tr><td><a href="#t0">Open Cart - Login Validation Test</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">17,433</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t1">Open Cart - Add Product to Cart Validation Test</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">24,673</td><td></td><td></td></tr>
+<tr><td><a href="#t2">Open Cart - Product Page Validation Test</a></td><td class="num">0</td><td class="num attn">1</td><td class="num attn">16</td><td class="num attn">8</td><td class="num">16,785</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t3">Open Cart - Checkout Cart Validation Test</a></td><td class="num">1</td><td class="num attn">1</td><td class="num">0</td><td class="num attn">1</td><td class="num">34,673</td><td></td><td></td></tr>
+<tr><th>Total</th><th class="num">6</th><th class="num attn">2</th><th class="num attn">16</th><th class="num attn">9</th><th class="num">93,564</th><th colspan="2"></th></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Open Cart Test Regression PW Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Open Cart - Login Validation Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">tests.TS_01_VerifyOpenCartLoginTests</td><td><a href="#m0">loginWithInvalidCredentialsTest</a></td><td rowspan="1">1688012284078</td><td rowspan="1">1689</td></tr><tr class="passedeven"><td><a href="#m1">loginWithValidCredentialsTest</a></td><td rowspan="1">1688012291097</td><td rowspan="1">1231</td></tr></tbody>
+<tbody id="t1"><tr><th colspan="4">Open Cart - Add Product to Cart Validation Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">tests.TS_02_VerifyAddProductToCartTests</td><td><a href="#m2">searchAndAddProductToCartWithLoginTest</a></td><td rowspan="1">1688012283291</td><td rowspan="1">3440</td></tr><tr class="passedeven"><td><a href="#m3">searchAndAddProductToCartWithoutLoginTest</a></td><td rowspan="1">1688012291651</td><td rowspan="1">1679</td></tr><tr class="passedeven"><td><a href="#m4">searchProductWhichNotExistsTest</a></td><td rowspan="1">1688012298763</td><td rowspan="1">853</td></tr></tbody>
+<tbody id="t2"><tr><th colspan="4">Open Cart - Product Page Validation Test &#8212; failed (configuration methods)</th></tr><tr class="failedeven"><td rowspan="1">tests.TS_04_VerifyProductsPageTest</td><td><a href="#m5">closePage</a></td><td rowspan="1">1688012309265</td><td rowspan="1">5</td></tr><tr><th colspan="4">Open Cart - Product Page Validation Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="8">tests.TS_04_VerifyProductsPageTest</td><td><a href="#m6">shareProductToSocialPlatformTest</a></td><td rowspan="8">1688012309451</td><td rowspan="8">2</td></tr><tr class="failedeven"><td><a href="#m7">shareProductToSocialPlatformTest</a></td></tr><tr class="failedeven"><td><a href="#m8">shareProductToSocialPlatformTest</a></td></tr><tr class="failedeven"><td><a href="#m9">shareProductToSocialPlatformTest</a></td></tr><tr class="failedeven"><td><a href="#m10">shareProductToSocialPlatformTest</a></td></tr><tr class="failedeven"><td><a href="#m11">shareProductToSocialPlatformTest</a></td></tr><tr class="failedeven"><td><a href="#m12">shareProductToSocialPlatformTest</a></td></tr><tr class="failedeven"><td><a href="#m13">shareProductToSocialPlatformTest</a></td></tr><tr><th colspan="4">Open Cart - Product Page Validation Test &#8212; skipped (configuration methods)</th></tr><tr class="skippedeven"><td rowspan="48">tests.TS_04_VerifyProductsPageTest</td><td><a href="#m14">closePage</a></td><td rowspan="24">1688012309448</td><td rowspan="24">0</td></tr><tr class="skippedeven"><td><a href="#m15">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m16">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m17">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m18">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m19">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m20">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m21">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m22">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m23">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m24">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m25">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m26">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m27">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m28">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m29">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m30">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m31">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m32">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m33">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m34">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m35">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m36">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m37">closePage</a></td></tr><tr class="skippedeven"><td><a href="#m38">startPlaywrightServer</a></td><td rowspan="24">1688012309398</td><td rowspan="24">0</td></tr><tr class="skippedeven"><td><a href="#m39">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m40">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m41">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m42">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m43">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m44">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m45">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m46">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m47">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m48">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m49">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m50">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m51">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m52">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m53">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m54">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m55">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m56">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m57">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m58">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m59">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m60">startPlaywrightServer</a></td></tr><tr class="skippedeven"><td><a href="#m61">startPlaywrightServer</a></td></tr><tr><th colspan="4">Open Cart - Product Page Validation Test &#8212; skipped</th></tr><tr class="skippedeven"><td rowspan="1">tests.TS_04_VerifyProductsPageTest</td><td><a href="#m62">sortProductsByPriceTest</a></td><td rowspan="1">1688012309461</td><td rowspan="1">0</td></tr><tr><th colspan="4">Open Cart - Product Page Validation Test &#8212; retried</th></tr><tr class="retriedeven"><td rowspan="16">tests.TS_04_VerifyProductsPageTest</td><td><a href="#m63">shareProductToSocialPlatformTest</a></td><td rowspan="16">1688012309384</td><td rowspan="16">1</td></tr><tr class="retriedeven"><td><a href="#m64">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m65">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m66">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m67">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m68">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m69">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m70">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m71">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m72">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m73">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m74">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m75">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m76">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m77">shareProductToSocialPlatformTest</a></td></tr><tr class="retriedeven"><td><a href="#m78">shareProductToSocialPlatformTest</a></td></tr></tbody>
+<tbody id="t3"><tr><th colspan="4">Open Cart - Checkout Cart Validation Test &#8212; failed (configuration methods)</th></tr><tr class="failedeven"><td rowspan="1">tests.TS_03_VerifyCheckoutCartTests</td><td><a href="#m79">closePage</a></td><td rowspan="1">1688012309885</td><td rowspan="1">2</td></tr><tr><th colspan="4">Open Cart - Checkout Cart Validation Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">tests.TS_03_VerifyCheckoutCartTests</td><td><a href="#m80">checkoutCartWithLoginTest</a></td><td rowspan="1">1688012292438</td><td rowspan="1">17445</td></tr><tr><th colspan="4">Open Cart - Checkout Cart Validation Test &#8212; skipped</th></tr><tr class="skippedeven"><td rowspan="1">tests.TS_03_VerifyCheckoutCartTests</td><td><a href="#m81">addMoreProductToCartAndCheckoutTest</a></td><td rowspan="1">1688012309890</td><td rowspan="1">0</td></tr><tr><th colspan="4">Open Cart - Checkout Cart Validation Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">tests.TS_03_VerifyCheckoutCartTests</td><td><a href="#m82">checkoutCartWithoutLoginTest</a></td><td rowspan="1">1688012282996</td><td rowspan="1">5120</td></tr></tbody>
+</table>
+<h2>Open Cart - Login Validation Test</h2><h3 id="m0">tests.TS_01_VerifyOpenCartLoginTests#loginWithInvalidCredentialsTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">tests.TS_01_VerifyOpenCartLoginTests#loginWithValidCredentialsTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Open Cart - Add Product to Cart Validation Test</h2><h3 id="m2">tests.TS_02_VerifyAddProductToCartTests#searchAndAddProductToCartWithLoginTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">tests.TS_02_VerifyAddProductToCartTests#searchAndAddProductToCartWithoutLoginTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">tests.TS_02_VerifyAddProductToCartTests#searchProductWhichNotExistsTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Open Cart - Product Page Validation Test</h2><h3 id="m5">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>[TestResult name=shareProductToSocialPlatformTest status=SKIP method=TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(java.lang.String,java.lang.String)[pri:0, instance:tests.TS_04_VerifyProductsPageTest@65c7a252] output={null}]</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.PageImpl.screenshotImpl(PageImpl.java:1061)
+	at com.microsoft.playwright.impl.PageImpl.lambda$screenshot$51(PageImpl.java:1000)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.screenshot(PageImpl.java:1000)
+	at base.PlaywrightFactory.takeScreenshot(PlaywrightFactory.java:162)
+	at tests.TestBase.closePage(TestBase.java:105)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:361)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:296)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:816)
+	at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:785)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:761)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 36 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>MacBook</td><td>Pinterest</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at jdk.internal.reflect.GeneratedMethodAccessor57.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 34 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>MacBook Air</td><td>Facebook</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>MacBook Air</td><td>Link</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Sony VAIO</td><td>Tumblr</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at jdk.internal.reflect.GeneratedMethodAccessor57.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 34 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>HP LP3065</td><td>NoPlatform</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at jdk.internal.reflect.GeneratedMethodAccessor57.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 34 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Canon EOS 5D</td><td>Twitter</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Product 8</td><td>Email</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Apple Cinema 30&quot;</td><td>LinkedIn</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m16">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m17">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m18">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m19">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m20">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m21">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m22">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m23">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m24">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m25">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m26">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m27">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m28">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m29">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m30">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m31">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m32">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m33">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m34">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m35">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m36">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m37">tests.TS_04_VerifyProductsPageTest#closePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m38">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m39">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m40">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m41">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m42">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m43">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m44">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m45">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m46">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m47">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m48">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m49">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m50">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m51">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m52">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m53">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m54">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m55">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m56">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m57">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m58">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m59">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m60">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m61">tests.TS_04_VerifyProductsPageTest#startPlaywrightServer</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m62">tests.TS_04_VerifyProductsPageTest#sortProductsByPriceTest</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.PageImpl.screenshotImpl(PageImpl.java:1061)
+	at com.microsoft.playwright.impl.PageImpl.lambda$screenshot$51(PageImpl.java:1000)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.screenshot(PageImpl.java:1000)
+	at base.PlaywrightFactory.takeScreenshot(PlaywrightFactory.java:162)
+	at tests.TestBase.closePage(TestBase.java:105)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:361)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:296)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:816)
+	at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:785)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:761)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 36 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m63">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Product 8</td><td>Email</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m64">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Sony VAIO</td><td>Tumblr</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at jdk.internal.reflect.GeneratedMethodAccessor57.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 34 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m65">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>MacBook</td><td>Pinterest</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at jdk.internal.reflect.GeneratedMethodAccessor57.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 34 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m66">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>MacBook Air</td><td>Link</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m67">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Apple Cinema 30&quot;</td><td>LinkedIn</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m68">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>MacBook Air</td><td>Link</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m69">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>HP LP3065</td><td>NoPlatform</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at jdk.internal.reflect.GeneratedMethodAccessor57.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 34 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m70">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>MacBook</td><td>Pinterest</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at jdk.internal.reflect.GeneratedMethodAccessor57.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 34 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m71">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>MacBook Air</td><td>Facebook</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m72">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Apple Cinema 30&quot;</td><td>LinkedIn</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m73">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Canon EOS 5D</td><td>Twitter</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m74">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>HP LP3065</td><td>NoPlatform</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at jdk.internal.reflect.GeneratedMethodAccessor57.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 34 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m75">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Sony VAIO</td><td>Tumblr</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m76">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Canon EOS 5D</td><td>Twitter</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m77">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>MacBook Air</td><td>Facebook</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target closed
+=========================== logs ===========================
+waiting for selector &quot;a.addthis_button_expanded&quot;
+============================================================
+  name=&apos;Error
+  stack=&apos;Error: Target closed
+=========================== logs ===========================
+waiting for selector &quot;a.addthis_button_expanded&quot;
+============================================================
+    at C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crConnection.js:206:16
+    at new Promise (&lt;anonymous&gt;)
+    at CRSession.send (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crConnection.js:202:12)
+    at CRExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crExecutionContext.js:89:28)
+    at FrameExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\javascript.js:73:61)
+    at evaluateExpression (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\javascript.js:264:26)
+    at async InjectedScriptPollHandler.finish (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dom.js:1040:22)
+    at async RerunnableTask.rerun (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\frames.js:1883:44)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.textContentImpl(FrameImpl.java:748)
+	at com.microsoft.playwright.impl.PageImpl.lambda$textContent$65(PageImpl.java:1171)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.textContent(PageImpl.java:1170)
+	at com.microsoft.playwright.Page.textContent(Page.java:5850)
+	at pages.ProductPage.getShareCount(ProductPage.java:197)
+	at pages.ProductPage.shareProductToSocialPlatform(ProductPage.java:126)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target closed
+=========================== logs ===========================
+waiting for selector &quot;a.addthis_button_expanded&quot;
+============================================================
+  name=&apos;Error
+  stack=&apos;Error: Target closed
+=========================== logs ===========================
+waiting for selector &quot;a.addthis_button_expanded&quot;
+============================================================
+    at C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crConnection.js:206:16
+    at new Promise (&lt;anonymous&gt;)
+    at CRSession.send (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crConnection.js:202:12)
+    at CRExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crExecutionContext.js:89:28)
+    at FrameExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\javascript.js:73:61)
+    at evaluateExpression (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\javascript.js:264:26)
+    at async InjectedScriptPollHandler.finish (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dom.js:1040:22)
+    at async RerunnableTask.rerun (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\frames.js:1883:44)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 33 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m78">tests.TS_04_VerifyProductsPageTest#shareProductToSocialPlatformTest</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>Product 8</td><td>Email</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.hoverImpl(FrameImpl.java:420)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$hover$20(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.hover(FrameImpl.java:411)
+	at com.microsoft.playwright.impl.LocatorImpl.hover(LocatorImpl.java:247)
+	at com.microsoft.playwright.Locator.hover(Locator.java:2218)
+	at pages.HomePage.navigateToProductsFromMenu(HomePage.java:134)
+	at tests.TS_04_VerifyProductsPageTest.shareProductToSocialPlatformTest(TS_04_VerifyProductsPageTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 35 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Open Cart - Checkout Cart Validation Test</h2><h3 id="m79">tests.TS_03_VerifyCheckoutCartTests#closePage</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>[TestResult name=checkoutCartWithLoginTest status=FAILURE method=TS_03_VerifyCheckoutCartTests.checkoutCartWithLoginTest()[pri:2, instance:tests.TS_03_VerifyCheckoutCartTests@72e5a8e] output={null}]</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.PageImpl.screenshotImpl(PageImpl.java:1061)
+	at com.microsoft.playwright.impl.PageImpl.lambda$screenshot$51(PageImpl.java:1000)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.screenshot(PageImpl.java:1000)
+	at base.PlaywrightFactory.takeScreenshot(PlaywrightFactory.java:162)
+	at tests.TestBase.closePage(TestBase.java:105)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:361)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:296)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:816)
+	at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:785)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:761)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target page, context or browser has been closed
+  name=&apos;Error
+  stack=&apos;Error: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dispatchers\dispatcher.js:300:49)
+    at PipeTransport.transport.onmessage (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\cli\driver.js:67:57)
+    at Immediate._onImmediate (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\protocol\transport.js:89:34)
+    at processImmediate (node:internal/timers:466:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 36 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m80">tests.TS_03_VerifyCheckoutCartTests#checkoutCartWithLoginTest</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Target closed
+=========================== logs ===========================
+waiting for selector &quot;//a[@href=&apos;#collapse-payment-address&apos;]&quot; to be visible
+============================================================
+  name=&apos;Error
+  stack=&apos;Error: Target closed
+=========================== logs ===========================
+waiting for selector &quot;//a[@href=&apos;#collapse-payment-address&apos;]&quot; to be visible
+============================================================
+    at C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crConnection.js:206:16
+    at new Promise (&lt;anonymous&gt;)
+    at CRSession.send (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crConnection.js:202:12)
+    at CRExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crExecutionContext.js:89:28)
+    at FrameExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\javascript.js:73:61)
+    at evaluateExpression (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\javascript.js:264:26)
+    at async InjectedScriptPollHandler.finishHandle (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dom.js:1030:22)
+    at async RerunnableTask.rerun (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\frames.js:1883:73)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:54)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:111)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:108)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:102)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:990)
+	at com.microsoft.playwright.impl.FrameImpl.waitForSelectorImpl(FrameImpl.java:980)
+	at com.microsoft.playwright.impl.PageImpl.lambda$waitForSelector$78(PageImpl.java:1420)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:87)
+	at com.microsoft.playwright.impl.PageImpl.waitForSelector(PageImpl.java:1419)
+	at com.microsoft.playwright.Page.waitForSelector(Page.java:6673)
+	at pages.ShoppingCartPage.checkoutCart(ShoppingCartPage.java:70)
+	at tests.TS_03_VerifyCheckoutCartTests.checkoutCartWithLoginTest(TS_03_VerifyCheckoutCartTests.java:69)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:962)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Target closed
+=========================== logs ===========================
+waiting for selector &quot;//a[@href=&apos;#collapse-payment-address&apos;]&quot; to be visible
+============================================================
+  name=&apos;Error
+  stack=&apos;Error: Target closed
+=========================== logs ===========================
+waiting for selector &quot;//a[@href=&apos;#collapse-payment-address&apos;]&quot; to be visible
+============================================================
+    at C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crConnection.js:206:16
+    at new Promise (&lt;anonymous&gt;)
+    at CRSession.send (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crConnection.js:202:12)
+    at CRExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\chromium\crExecutionContext.js:89:28)
+    at FrameExecutionContext.evaluateWithArguments (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\javascript.js:73:61)
+    at evaluateExpression (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\javascript.js:264:26)
+    at async InjectedScriptPollHandler.finishHandle (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\dom.js:1030:22)
+    at async RerunnableTask.rerun (C:\Users\SOURAV~1\AppData\Local\Temp\playwright-java-18224007718711766098\package\lib\server\frames.js:1883:73)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:190)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:170)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:109)
+	... 33 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m81">tests.TS_03_VerifyCheckoutCartTests#addMoreProductToCartAndCheckoutTest</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.Throwable: Method tests.TS_03_VerifyCheckoutCartTests.addMoreProductToCartAndCheckoutTest() on instance tests.TS_03_VerifyCheckoutCartTests@72e5a8e depends on not successfully finished methods 
+[tests.TS_03_VerifyCheckoutCartTests.checkoutCartWithLoginTest() on instance tests.TS_03_VerifyCheckoutCartTests@72e5a8e]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:150)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:806)
+	at org.testng.TestRunner.run(TestRunner.java:601)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:433)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:471)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:833)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m82">tests.TS_03_VerifyCheckoutCartTests#checkoutCartWithoutLoginTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>
